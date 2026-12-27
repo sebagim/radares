@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 7,
-  "updatedAt": "2026-12-21T12:36:06Z",
+  "dataVersion": 8,
+  "updatedAt": "2026-12-27T22:41:08Z",
   "country": "UY",
-  "radarCount": 172,
-  "downloadUrl": "https://sebagim.github.io/radares/radars/uy/radars-v7.json",
-  "sha256": "287a7abcf8a2d796d7d164cae0d68ec1fc55b2360054d07ff6d69b07ee9edde3",
-  "fileSizeBytes": 495070
+  "radarCount": 175,
+  "downloadUrl": "https://sebagim.github.io/radares/radars/uy/radars-v8.json",
+  "sha256": "e07ad2e20932ac383828fc9d63575dfbbfb28065242ead89a7cf4e597f40968a",
+  "fileSizeBytes": 504190
 }
